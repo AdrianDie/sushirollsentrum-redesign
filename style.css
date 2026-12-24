@@ -137,6 +137,7 @@ section[id]{scroll-margin-top:96px}
 .section-head.center{margin-inline:auto;text-align:center}
 .section-head h2{font-size:clamp(30px,4.4vw,50px);margin-top:10px}
 .section-head p{margin-top:16px;color:var(--ink-soft);font-size:17px;max-width:52ch}
+.section-head.center p{margin-inline:auto}
 .section--ink .section-head p{color:#c9c3b1}
 
 /* ---------- Per-word headline reveal (sabi-sushi-style signature) ---------- */
@@ -356,6 +357,7 @@ section[id]{scroll-margin-top:96px}
 
 /* ---------- Reviews ---------- */
 .review-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.5vw,26px);max-width:760px;margin-inline:auto}
+.review-grid--single{grid-template-columns:1fr;max-width:380px}
 .review-card{
   background:var(--white);border:1px solid var(--line);border-radius:var(--radius-sm);
   padding:clamp(28px,4vw,36px);text-align:center;
