@@ -226,7 +226,7 @@
      bare konverteringen når klikket skjer. */
   document.addEventListener('click', function (e) {
     var el = e.target.closest('[data-event="bestill-klikk"]');
-    if (el && typeof gtag === 'function') {
+    if (el && typeof gtag === 'function' && window.samtykkeTil && window.samtykkeTil('ads')) {
       gtag('event', 'conversion', {
         'send_to': 'AW-17305551721/uEUrCNTTrogdEOmG97tA',
         'value': 1.0,
